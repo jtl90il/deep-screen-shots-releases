@@ -1,9 +1,9 @@
 {
-  "version": "0.3.5",
-  "buildId": "DSS-Mac-0.3.5-dev",
-  "releasePage": "https://github.com/jtl90il/deep-screen-shots-releases/releases/tag/DSS-Mac-0.3.5-dev",
-  "arm64Url": "https://github.com/jtl90il/deep-screen-shots-releases/releases/download/DSS-Mac-0.3.5-dev/Deep-Screen-Shots-Mac-0.3.5-dev-arm64.zip",
-  "arm64Sha256": "73a30e64cc8a23d60b6fd9fced18f323f0e010f304037cb00f4b6f2734bd1a6a",
-  "x64Url": "https://github.com/jtl90il/deep-screen-shots-releases/releases/download/DSS-Mac-0.3.5-dev/Deep-Screen-Shots-Mac-0.3.5-dev-x64.zip",
-  "x64Sha256": "9e6508156f81fbcf215ed58b4f68cbac612e98297d9d7641cc0030ad54cb9719"
+  "version": "0.3.6",
+  "buildId": "DSS-Mac-0.3.6-dev",
+  "releasePage": "https://github.com/jtl90il/deep-screen-shots-releases/releases/tag/DSS-Mac-0.3.6-dev",
+  "arm64Url": "https://github.com/jtl90il/deep-screen-shots-releases/releases/download/DSS-Mac-0.3.6-dev/Deep-Screen-Shots-Mac-0.3.6-dev-arm64.zip",
+  "arm64Sha256": "b4d530f85f56a2ece160711c585024f7349a289ae2d4c6e2dd72e68bec473dff",
+  "x64Url": "https://github.com/jtl90il/deep-screen-shots-releases/releases/download/DSS-Mac-0.3.6-dev/Deep-Screen-Shots-Mac-0.3.6-dev-x64.zip",
+  "x64Sha256": "af5a07eee183daf3acde958bea3c4a80e605ae790a53eb2ae8c4fea49574b31a"
 }
