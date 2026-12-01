@@ -5,8 +5,8 @@
   "buildId": "DSS-0.9.0-r35",
   "channel": "Beta",
   "installerUrl": "https://github.com/jtl90il/deep-screen-shots-releases/releases/download/DSS-0.9.0-r35-beta/Deep-Screen-Shots-Setup-DSS-0.9.0-r35.exe",
-  "installerSha256": "9028c7c4e831a13b4cf72bd7df6aa53de8363481a7ec30198699a9ee6dd669e9",
+  "installerSha256": "0c002a1e90c8d59dbb5449181d75f7e89d21186bb8b79c2490bc4588567897dd",
   "portableUrl": "https://github.com/jtl90il/deep-screen-shots-releases/releases/download/DSS-0.9.0-r35-beta/Deep-Screen-Shots-Portable-DSS-0.9.0-r35.zip",
-  "portableSha256": "f7a5087e73878ec3ba803f89343ff168d725e47e0c9994c894188a031024b134",
-  "publishedAtUtc": "2026-12-01T01:53:00Z"
+  "portableSha256": "17349783294df388dc8919df0159268fe51a5ac55fff5b9cb115652d0aa6fb22",
+  "publishedAtUtc": "2026-12-01T08:08:08.7342159Z"
 }
